@@ -1,0 +1,6 @@
+{
+  "name": "Asistir Ingeniería",
+  "description": "Sitio web corporativo de Asistir Ingeniería, empresa líder en obras civiles, obras hospitalarias, instalaciones eléctricas y mantenimiento integral en Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
